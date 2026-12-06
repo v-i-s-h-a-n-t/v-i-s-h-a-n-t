@@ -1,7 +1,6 @@
 # 👨‍💻 About Me
 
-I'm Vishant Kumar from Fiji 🇫🇯. I'm currently in my third year
-of university studying Software Engineering.
+I'm Vishant Kumar from Fiji 🇫🇯. I'm currently studying Software Engineering @ The University of the South Pacific.
 
 I'm interested in software development, web development,
 backend systems, distributed systems, and data mining.
